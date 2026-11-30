@@ -1,0 +1,29 @@
+# Example Industrial Co., Ltd.
+
+> Also written as: Example Industrial. Canonical domain: https://www.example.com/
+
+> Example Industrial is an ISO 9001-certified precision manufacturer producing custom CNC machined aluminum enclosures and heat sinks for industrial automation, medical device, and telecommunications OEMs in North America and Europe.
+
+## Core Capabilities
+
+- [Custom CNC Machining](https://www.example.com/services/custom-cnc-machining/): 3-axis and 5-axis milling for 6061-T6 and 7075-T6 aluminum, tolerances down to +/- 0.01 mm, bead blasting, and Type II/III anodizing.
+- [Sheet Metal Fabrication](https://www.example.com/services/sheet-metal-fabrication/): laser cutting, CNC bending, welding, and powder coating for industrial cabinets and brackets.
+
+## Technical Guides & Specifications
+
+- [Aluminum Grade Selection Guide: 6061 vs. 7075](https://www.example.com/guides/6061-vs-7075-aluminum/)
+- [DFM Checklist for Export CNC Parts](https://www.example.com/guides/cnc-dfm-checklist/)
+
+## Company & Quality Evidence
+
+- [About Example Industrial](https://www.example.com/about/): manufacturing facility overview, inspection equipment (CMM), and export markets served.
+- [Quality & Compliance](https://www.example.com/quality/): ISO 9001 scope, RoHS/REACH material certificates, and inspection documentation available per order.
+
+## Contact
+
+- Email: sales@example.com
+- [Request a Quote](https://www.example.com/contact/)
+
+## Scope & Limitations
+
+Published tolerances, lead times, and certifications apply to verified drawings and confirmed production orders. Final specifications are confirmed in writing during DFM review.

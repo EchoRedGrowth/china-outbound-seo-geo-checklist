@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.example.com/#organization",
+      "name": "Example Industrial Co., Ltd.",
+      "alternateName": ["Example Industrial"],
+      "url": "https://www.example.com/",
+      "logo": "https://www.example.com/assets/logo.png",
+      "description": "ISO-certified manufacturer supplying precision aluminum enclosures and CNC machined components for industrial OEM buyers in North America and Europe.",
+      "email": "sales@example.com",
+      "areaServed": ["United States", "European Union", "International"],
+      "knowsLanguage": ["en", "zh-CN"],
+      "sameAs": [
+        "https://www.linkedin.com/company/example-industrial",
+        "https://github.com/example-industrial"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.example.com/#website",
+      "url": "https://www.example.com/",
+      "name": "Example Industrial",
+      "inLanguage": ["en", "zh-CN"],
+      "publisher": {
+        "@id": "https://www.example.com/#organization"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.example.com/services/custom-cnc-machining/#service",
+      "name": "Custom CNC Machining for Industrial Enclosures",
+      "serviceType": "Custom CNC Machining",
+      "url": "https://www.example.com/services/custom-cnc-machining/",
+      "provider": {
+        "@id": "https://www.example.com/#organization"
+      },
+      "areaServed": ["United States", "European Union"],
+      "description": "Precision 5-axis CNC machining for 6061/7075 aluminum enclosures with tolerances down to +/- 0.01 mm, anodizing, and RoHS-compliant documentation."
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.example.com/services/custom-cnc-machining/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What tolerances and materials do you support for custom CNC enclosures?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Standard machining tolerances are +/- 0.02 mm, with critical features held to +/- 0.01 mm upon drawing review. Common materials include 6061-T6, 7075-T6 aluminum, and 304/316 stainless steel."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What files are required for an RFQ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Submit 3D STEP/IGES files alongside 2D PDF drawings specifying material grade, surface finish, critical tolerances, and estimated order quantity."
+          }
+        }
+      ]
+    }
+  ]
+}
